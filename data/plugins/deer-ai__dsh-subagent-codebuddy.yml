@@ -1,0 +1,8 @@
+url: https://github.com/deer-ai/dsh-subagent-codebuddy
+name: deer-ai/dsh-subagent-codebuddy
+category: tools
+description:
+  en: One-shot CodeBuddy subagent provider over ACP that delegates self-contained text tasks to the locally signed-in CodeBuddy CLI and returns only the final answer or a safe failure diagnostic.
+  zh: 一次性 CodeBuddy 子代理提供方：通过 ACP 把自包含文本任务委派给本机已登录的 CodeBuddy CLI，只返回最终答案或安全故障诊断。
+icon: https://raw.githubusercontent.com/deer-ai/dsh-subagent-codebuddy/main/assets/icon-180.png
+tarball: https://github.com/deer-ai/dsh-subagent-codebuddy/releases/download/v0.1.0/deer-ai-dsh-subagent-codebuddy-0.1.0.tgz
